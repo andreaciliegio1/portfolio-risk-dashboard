@@ -1,0 +1,43 @@
+{
+  "metrics": {
+    "observations": 751,
+    "annualised_return": 0.13848303307362841,
+    "annualised_volatility": 0.13275402164079295,
+    "sharpe_ratio": 0.8926957882827862,
+    "max_drawdown": -0.13891098187591477,
+    "best_day": 0.07843410106409053,
+    "worst_day": -0.04817071714055046,
+    "positive_days_pct": 0.5525965379494008,
+    "historical_var_95": 0.012576781586054527,
+    "historical_es_95": 0.019248673171800523,
+    "parametric_var_95": 0.013205807175840896,
+    "parametric_es_95": 0.01670024537608181,
+    "historical_var_99": 0.023719739907559878,
+    "historical_es_99": 0.03290446755364325,
+    "parametric_var_99": 0.01890495090915563,
+    "parametric_es_99": 0.021738794367443755,
+    "beta_vs_benchmark": 0.7919159839155332
+  },
+  "factor_exposure": {
+    "alpha_daily": 7.026038202139365e-05,
+    "alpha_annualised": 0.017862656805162525,
+    "betas": {
+      "MKT": 0.7805061198999191,
+      "SMB": 0.056851928155403526,
+      "HML": 0.03304814063925072,
+      "MOM": 0.08368644178296263
+    },
+    "r_squared": 0.9313413366873129,
+    "residual_volatility_annualised": 0.03478526838321779,
+    "observations": 751
+  },
+  "weights": {
+    "SPY": 0.3,
+    "QQQ": 0.2,
+    "XLF": 0.1,
+    "XLE": 0.05,
+    "TLT": 0.15,
+    "GLD": 0.1,
+    "EEM": 0.1
+  }
+}

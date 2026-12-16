@@ -1,0 +1,10 @@
+scenario,type,pnl_pct
+Equity crash (-20% market),factor,-0.16497777291760599
+Stagflation,factor,-0.12119064009449053
+Liquidity squeeze,factor,-0.11289033769015255
+Tech correction,asset,-0.096
+Banking stress,asset,-0.088
+Rates shock / growth sell-off,factor,-0.08781565441025449
+Flight to quality,asset,-0.087
+Energy spike,asset,-0.023
+Risk-on rally (+12% market),factor,0.09945817079056955
