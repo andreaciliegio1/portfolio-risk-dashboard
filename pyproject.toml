@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "portfolio-risk-dashboard"
+version = "1.0.0"
+description = "Portfolio risk analytics: VaR, Expected Shortfall, stress tests, drawdown and factor exposure"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Andrea Ciliegio" }]
+dependencies = ["numpy>=1.24", "pandas>=2.0", "matplotlib>=3.7"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+portfolio-risk-dashboard = "portfolio_risk_dashboard.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["portfolio_risk_dashboard*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
