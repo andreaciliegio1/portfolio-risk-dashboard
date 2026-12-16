@@ -1,0 +1,22 @@
+{
+  "source": "Yahoo Finance chart API adjusted close",
+  "downloaded_at_utc": "2026-12-16T14:53:50.883895+00:00",
+  "holdings": [
+    "SPY",
+    "QQQ",
+    "XLF",
+    "XLE",
+    "TLT",
+    "GLD",
+    "EEM"
+  ],
+  "factor_proxies": {
+    "MKT": "SPY",
+    "SMB": "IWM-SPY",
+    "HML": "IWD-IWF",
+    "MOM": "MTUM-SPY"
+  },
+  "start": "2023-12-18",
+  "end": "2026-12-16",
+  "rows": 752
+}
